@@ -1,0 +1,7 @@
+*.exe
+*.bak
+*.o
+*.obj
+*.pdb
+settings.ini
+quickstats.ini
